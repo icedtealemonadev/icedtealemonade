@@ -12,7 +12,7 @@ Paste any Solana coin and see what's really in the glass. Good signs pour tea. B
 - **The ice.** Every cube is a whale, and linked wallets are frozen together. Pull one out to see where the price lands if they sell.
 - **Thirsty.** New launches people are really buying, already poured.
 - **The to-go cup.** A tiny glass that floats over whatever else you're doing, with a bell for last call.
-- **The blind taste test.** Five pairs of real coins a day, names hidden. One in each pair is up. Tomorrow's five get picked in this repo every night.
+- **The blind taste test.** Five pairs of real coins a day, names hidden. Pick the one that did better. Tomorrow's five get picked in this repo every night.
 
 ## Who made it
 

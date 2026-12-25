@@ -15,6 +15,10 @@ async function look(url, take) { try { take(await get(url)); } catch (e) { conso
 // Late in the day it's tomorrow's test, otherwise it's today's.
 const now = Date.now(), day = Math.floor(now / 864e5) + (new Date(now).getUTCHours() >= 18 ? 1 : 0);
 
+// Once a day has started its five stay put, even if GitHub runs this late.
+const last = JSON.parse(readFileSync('data/taste.json', 'utf8')).day;
+if (last === day && new Date(now).getUTCHours() < 18) { console.log('Already poured.'); process.exit(0); }
+
 // Where coins come from: the regulars, the busiest pools, and whatever people are paying to be seen today.
 const ids = new Set(Object.values(JSON.parse(readFileSync('data/regulars.json', 'utf8'))));
 for (const list of ['/token-boosts/top/v1', '/token-boosts/latest/v1', '/community-takeovers/latest/v1']) await look(DEX + list, L => { for (const c of L) if (c.chainId === 'solana') ids.add(c.tokenAddress); });

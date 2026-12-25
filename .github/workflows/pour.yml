@@ -2,6 +2,7 @@ name: Pour tomorrow's taste test
 on:
   schedule:
     - cron: '35 23 * * *'
+    - cron: '25 0 * * *'   # a second try, in case the first one never ran
   workflow_dispatch:
 permissions:
   contents: write

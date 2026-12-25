@@ -1,60 +1,52 @@
 {
  "day": 20813,
  "date": "2026-12-26",
- "poured": "2026-12-25T22:33:56.661Z",
+ "poured": "2026-12-25T22:37:09.731Z",
  "rounds": [
   [
    {
-    "id": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
-    "name": "Peanut the Squirrel",
-    "tk": "Pnut",
-    "img": "https://cdn.dexscreener.com/cms/images/7QdTiOGAHNPU2UAi?width=800&height=800&quality=95&format=auto",
-    "cap": 5409518,
-    "born": 1730387206000,
-    "liq": 872283.31,
-    "up": 4.53
+    "id": "wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump",
+    "name": "USOV",
+    "tk": "USOV",
+    "cap": 563501755,
+    "born": 1797728836000,
+    "liq": 1562620.81,
+    "up": 38.68
    },
    {
-    "id": "2c6vrL2X7sm2edHwpb3mSFSh8q6qU9CvbNdMZud8pump",
-    "name": "PROJECT 2027",
-    "tk": "P27",
-    "cap": 103409818,
-    "born": 1798088902000,
-    "liq": 667528.06,
-    "up": -62.35
+    "id": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+    "name": "SPX6900 (Wormhole)",
+    "tk": "SPX",
+    "img": "https://cdn.dexscreener.com/cms/images/4bb3c10a18160c945786d4bd3a990ddf2134fbc456524a476a70531776446b5e?width=800&height=800&quality=95&format=auto",
+    "cap": 33790096,
+    "born": 1703129888000,
+    "liq": 1399129.61,
+    "up": 1.24
    }
   ],
   [
    {
-    "id": "8TJdc7JrdeXrih1LHxKfFJMJfQwKoTpLwova2kan7By7",
-    "name": "XMR",
-    "tk": "MONERO",
-    "cap": 2046606387,
-    "born": 1797850040000,
-    "liq": 1102065880.2,
-    "up": 1.35
+    "id": "7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech",
+    "name": "tech.fun",
+    "tk": "TECH",
+    "img": "https://cdn.dexscreener.com/cms/images/AMUhMJ8XFVVJDDWY?width=800&height=800&quality=95&format=auto",
+    "cap": 384780,
+    "born": 1796671939000,
+    "liq": 49903.45,
+    "up": 24.78
    },
    {
-    "id": "yXTfwHhD1eUQtzp6yNnEKFtzBZPdUh5ACbd6fW5pump",
-    "name": "FCR",
-    "tk": "FCR",
-    "cap": 3290891040,
-    "born": 1798042606000,
-    "liq": 3767286.15,
-    "up": 11.99
+    "id": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+    "name": "Popcat",
+    "tk": "POPCAT",
+    "img": "https://cdn.dexscreener.com/cms/images/Pp6Fvh41hc0bHGK8?width=800&height=800&quality=95&format=auto",
+    "cap": 22957060,
+    "born": 1702415044000,
+    "liq": 1973486.89,
+    "up": -1.79
    }
   ],
   [
-   {
-    "id": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
-    "name": "OFFICIAL TRUMP",
-    "tk": "TRUMP",
-    "img": "https://cdn.dexscreener.com/cms/images/85a2613c51c8ded8e51b1b3910487ab66691cb60fecec7d0905481a603bba899?width=800&height=800&quality=95&format=auto",
-    "cap": 282720688,
-    "born": 1737215500000,
-    "liq": 101962.92,
-    "up": -0.13
-   },
    {
     "id": "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump",
     "name": "Just a chill guy",
@@ -63,51 +55,59 @@
     "cap": 7342745,
     "born": 1731701302000,
     "liq": 867387.76,
-    "up": 6.3
+    "up": 5.75
+   },
+   {
+    "id": "63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9",
+    "name": "GIGACHAD",
+    "tk": "GIGA",
+    "img": "https://cdn.dexscreener.com/cms/images/102ba1dee6cf6239b293dbd86e0e11ddf78e74cdce00030c4511096bd2480e26?width=800&height=800&quality=95&format=auto",
+    "cap": 11742623,
+    "born": 1704403186000,
+    "liq": 960565.62,
+    "up": -1.43
    }
   ],
   [
-   {
-    "id": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
-    "name": "CASH",
-    "tk": "CASH",
-    "img": "https://cdn.dexscreener.com/cms/images/https%3A%2F%2Fcoin-images.coingecko.com%2Fcoins%2Fimages%2F69679%2Flarge%2Fcash.jpg%3F1759283906?width=800&height=800&quality=95&format=auto",
-    "cap": 104500,
-    "born": 1757652981000,
-    "liq": 2659001.72,
-    "up": 0.03
-   },
    {
     "id": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
     "name": "Litterbook",
     "tk": "LITT",
     "img": "https://cdn.dexscreener.com/cms/images/xOr7iXFnxUnSUTen?width=800&height=800&quality=95&format=auto",
-    "cap": 106307,
+    "cap": 106148,
     "born": 1797831957000,
-    "liq": 20463.17,
-    "up": 15.92
+    "liq": 20472.78,
+    "up": 15.74
+   },
+   {
+    "id": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
+    "name": "cat in a dogs world",
+    "tk": "MEW",
+    "img": "https://cdn.dexscreener.com/cms/images/33effe52dd5b1f6574ca5baaca9c02fecdecb557607a2a72889ceb0537eae9be?width=800&height=800&quality=95&format=auto",
+    "cap": 24247016,
+    "born": 1711430534000,
+    "liq": 5527916.58,
+    "up": -1.95
    }
   ],
   [
    {
-    "id": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
-    "name": "dogwifhat",
-    "tk": "WIF",
-    "img": "https://cdn.dexscreener.com/cms/images/c3788335fe7010d9c32ede4f211118f4a703e0b47fee61cd503c33cc9cde242a?width=800&height=800&quality=95&format=auto",
-    "cap": 116247522,
-    "born": 1700510070000,
-    "liq": 3402801.5,
-    "up": -0.31
+    "id": "47MpD2CfEZEmJESzkrAmtGi74ieuWC96o1hRRbTDpump",
+    "name": "United States Federal Fund",
+    "tk": "USFF",
+    "cap": 45232668,
+    "born": 1797949639000,
+    "liq": 442812.92,
+    "up": 91.84
    },
    {
-    "id": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
-    "name": "Alpie",
-    "tk": "PIE",
-    "img": "https://cdn.dexscreener.com/cms/images/eaNWwrwuiGIhprPH?width=800&height=800&quality=95&format=auto",
-    "cap": 987469,
-    "born": 1768386607000,
-    "liq": 106819.47,
-    "up": 212
+    "id": "4MvoyHyZbUnsj1yy67n85SuC5QtqZDQUq7D3DQ8ppump",
+    "name": "Federal Crypto Reserve",
+    "tk": "FCR",
+    "cap": 118956872,
+    "born": 1798045728000,
+    "liq": 717264.69,
+    "up": -70.21
    }
   ]
  ]

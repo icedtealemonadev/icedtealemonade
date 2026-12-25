@@ -31,7 +31,7 @@ const DULL = /^(w?sol|usd|eur|[a-z]*usd[a-z]*|.{1,6}sol|w?btc|cbbtc|w?eth)$/i;  
 const coins = [...pools]
   .filter(([, p]) => trades(p) > 60 && (p.volume?.h24 || 0) > 3e3 && deep(p) > 8e3 && p.pairCreatedAt && now - p.pairCreatedAt > 864e5)
   .map(([id, p]) => ({ id, name: String(p.baseToken.name || '').trim(), tk: String(p.baseToken.symbol || '').trim().replace(/^\$+/, ''), img: p.info?.imageUrl, cap: p.marketCap ?? p.fdv, born: p.pairCreatedAt, liq: p.liquidity.usd, up: p.priceChange?.h24 ?? 0 }))
-  .filter(c => c.tk && c.name && !DULL.test(c.tk) && c.cap > 25e3)
+  .filter(c => c.tk && c.name && !DULL.test(c.tk) && c.cap > 25e3 && c.cap < 400 * c.liq)   // a huge market cap on a tiny pool is a fake one
   .sort((a, b) => b.up - a.up);
 
 // Same day, same five, for everyone. A coin from the better half meets one from the worse half.

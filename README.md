@@ -16,9 +16,9 @@ Paste any Solana coin and see what's really in the glass. Good signs pour tea. B
 
 ## Who made it
 
-icedtealemonade is made by [icedtealemonadev](https://github.com/icedtealemonadev).
+icedtealemonade is made by [icedtealemonadev](https://github.com/icedtealemonadev). On X it's [@icedtlemonade](https://x.com/icedtlemonade), and that's the only official account.
 
-There's no official coin. If that changes, its address will be on [icedtealemonade.xyz](https://icedtealemonade.xyz). Launching one for the tool on pump.fun? Send the creator fees to the GitHub account **icedtealemonadev**.
+There's no official coin. If that changes, its address will be on [icedtealemonade.xyz](https://icedtealemonade.xyz), so check there before you buy anything with this name. If you made one for the tool on pump.fun, the creator fees go to the GitHub account **icedtealemonadev**.
 
 ## What's in here
 

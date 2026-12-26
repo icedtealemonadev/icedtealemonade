@@ -18,6 +18,8 @@ Paste any Solana coin and see what's really in the glass. Good signs pour tea. B
 
 icedtealemonade is made by [icedtealemonadev](https://github.com/icedtealemonadev). On X it's [@icedtlemonade](https://x.com/icedtlemonade), and that's the only official account.
 
+**Ticker:** $ITL
+
 **CA:** `BWW1AEzNKz82zPLnVBpnMGFLrHPneWWQHUf91117pump`
 
 **Creator fees go to:** `AZXEWWkzStrUqUEsxUuxQkn326ibAacGQPW9ok4xs9da`, the same wallet that launched it.

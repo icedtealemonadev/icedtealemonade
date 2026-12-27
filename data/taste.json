@@ -1,114 +1,114 @@
 {
- "day": 20813,
- "date": "2026-12-26",
- "poured": "2026-12-25T23:53:06.361Z",
+ "day": 20814,
+ "date": "2026-12-27",
+ "poured": "2026-12-27T02:47:36.298Z",
  "rounds": [
   [
    {
-    "id": "63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9",
-    "name": "GIGACHAD",
-    "tk": "GIGA",
-    "img": "https://cdn.dexscreener.com/cms/images/102ba1dee6cf6239b293dbd86e0e11ddf78e74cdce00030c4511096bd2480e26?width=800&height=800&quality=95&format=auto",
-    "cap": 17701933,
-    "born": 1704403186000,
-    "liq": 1204731.47,
-    "up": 47.98
+    "id": "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13",
+    "name": "Ultron",
+    "tk": "Ultron",
+    "img": "https://cdn.dexscreener.com/cms/images/Zixu_dYenv6CU5je?width=800&height=800&quality=95&format=auto",
+    "cap": 73442,
+    "born": 1798131485000,
+    "liq": 18289.15,
+    "up": 59.21
    },
    {
-    "id": "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump",
-    "name": "Just a chill guy",
-    "tk": "CHILLGUY",
-    "img": "https://cdn.dexscreener.com/cms/images/20ae19e21d577f3aead6ae8722a7a3a66c5376cbf11f10d278807bef32551b46?width=800&height=800&quality=95&format=auto",
-    "cap": 7418872,
-    "born": 1731701302000,
-    "liq": 873517.27,
-    "up": 1.03
+    "id": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+    "name": "USELESS COIN",
+    "tk": "USELESS",
+    "img": "https://cdn.dexscreener.com/cms/images/4f8af59f26d45252fb4379d4b1a1e61d0b419fd34dab2ec9f3ba77585d1783cb?width=800&height=800&quality=95&format=auto",
+    "cap": 123506025,
+    "born": 1746886996000,
+    "liq": 2848311.96,
+    "up": -6.18
    }
   ],
   [
    {
-    "id": "7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech",
-    "name": "tech.fun",
-    "tk": "TECH",
-    "img": "https://cdn.dexscreener.com/cms/images/AMUhMJ8XFVVJDDWY?width=800&height=800&quality=95&format=auto",
-    "cap": 351997,
-    "born": 1796671939000,
-    "liq": 47717.63,
-    "up": 18.02
+    "id": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+    "name": "Cartoon Money",
+    "tk": "CBUCKS",
+    "img": "https://cdn.dexscreener.com/cms/images/2bajn2a05AdQGV-4?width=800&height=800&quality=95&format=auto",
+    "cap": 3218615,
+    "born": 1791311393000,
+    "liq": 214709.55,
+    "up": -13.37
    },
    {
-    "id": "CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump",
-    "name": "Goatseus Maximus",
-    "tk": "GOAT",
-    "img": "https://cdn.dexscreener.com/cms/images/e857505d98436d21d13451a83c93ff4db36d0b53829af8070ddae75845d9b459?width=800&height=800&quality=95&format=auto",
-    "cap": 9972191,
-    "born": 1728595144000,
-    "liq": 946992.97,
-    "up": -2.75
+    "id": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+    "name": "Popcat",
+    "tk": "POPCAT",
+    "img": "https://cdn.dexscreener.com/cms/images/Pp6Fvh41hc0bHGK8?width=800&height=800&quality=95&format=auto",
+    "cap": 22391533,
+    "born": 1702415044000,
+    "liq": 1922835.48,
+    "up": -2.65
    }
   ],
   [
+   {
+    "id": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1",
+    "name": "2027",
+    "tk": "2027",
+    "img": "https://cdn.dexscreener.com/cms/images/6hpapb4S5oJ_NvSy?width=800&height=800&quality=95&format=auto",
+    "cap": 89743,
+    "born": 1796235618000,
+    "liq": 20202.63,
+    "up": -52
+   },
    {
     "id": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
     "name": "ZOGE",
     "tk": "ZOGE",
     "img": "https://cdn.dexscreener.com/cms/images/2V5HYmGPrCbpL7h0?width=800&height=800&quality=95&format=auto",
-    "cap": 1635603,
+    "cap": 1793968,
     "born": 1796682663000,
-    "liq": 89009.77,
-    "up": 10.75
-   },
-   {
-    "id": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
-    "name": "cat in a dogs world",
-    "tk": "MEW",
-    "img": "https://cdn.dexscreener.com/cms/images/33effe52dd5b1f6574ca5baaca9c02fecdecb557607a2a72889ceb0537eae9be?width=800&height=800&quality=95&format=auto",
-    "cap": 24326292,
-    "born": 1711430534000,
-    "liq": 5545986.03,
-    "up": -2.32
+    "liq": 92886.11,
+    "up": -2.53
    }
   ],
   [
    {
-    "id": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-    "name": "three.ws",
-    "tk": "three",
-    "img": "https://cdn.dexscreener.com/cms/images/j22gRd6Z2GowwOvM?width=800&height=800&quality=95&format=auto",
-    "cap": 868071,
-    "born": 1777446541000,
-    "liq": 163722.28,
-    "up": 14.46
+    "id": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+    "name": "Peanut the Squirrel",
+    "tk": "Pnut",
+    "img": "https://cdn.dexscreener.com/cms/images/7QdTiOGAHNPU2UAi?width=800&height=800&quality=95&format=auto",
+    "cap": 5123479,
+    "born": 1730387206000,
+    "liq": 837557.9,
+    "up": -2.01
    },
    {
-    "id": "8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu",
-    "name": "Office Noun",
-    "tk": "OFFICENOUN",
-    "img": "https://cdn.dexscreener.com/cms/images/TdZBs6WEdvxqBpDX?width=800&height=800&quality=95&format=auto",
-    "cap": 66781,
-    "born": 1797828684000,
-    "liq": 18108.35,
-    "up": -4.89
-   }
-  ],
-  [
-   {
-    "id": "47MpD2CfEZEmJESzkrAmtGi74ieuWC96o1hRRbTDpump",
-    "name": "United States Federal Fund",
-    "tk": "USFF",
-    "cap": 46723747,
-    "born": 1797949639000,
-    "liq": 450297.76,
-    "up": 88.45
-   },
-   {
-    "id": "4MvoyHyZbUnsj1yy67n85SuC5QtqZDQUq7D3DQ8ppump",
+    "id": "RZDqcYLUczpgmwdespxtXr4RcpS3zddMFHh1dQkpump",
     "name": "Federal Crypto Reserve",
     "tk": "FCR",
-    "cap": 122387579,
-    "born": 1798045728000,
-    "liq": 727914.66,
-    "up": -69.87
+    "cap": 257332661,
+    "born": 1798130313000,
+    "liq": 1042301.09,
+    "up": -86.25
+   }
+  ],
+  [
+   {
+    "id": "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump",
+    "name": "Just a chill guy",
+    "tk": "CHILLGUY",
+    "img": "https://cdn.dexscreener.com/cms/images/20ae19e21d577f3aead6ae8722a7a3a66c5376cbf11f10d278807bef32551b46?width=800&height=800&quality=95&format=auto",
+    "cap": 7002352,
+    "born": 1731701302000,
+    "liq": 835773.42,
+    "up": -6.92
+   },
+   {
+    "id": "8GCUKfE5Nm9NQmyjiA9KWhTbkFksjNqYYnA3Mbtt1USD",
+    "name": "USDT TRC20",
+    "tk": "TRC20",
+    "cap": 1499700070,
+    "born": 1798177394000,
+    "liq": 1498701450.21,
+    "up": 0
    }
   ]
  ]

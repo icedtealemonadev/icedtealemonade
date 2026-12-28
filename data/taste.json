@@ -1,50 +1,93 @@
 {
- "day": 20814,
- "date": "2026-12-27",
- "poured": "2026-12-27T02:47:36.298Z",
+ "day": 20815,
+ "date": "2026-12-28",
+ "poured": "2026-12-28T03:12:33.539Z",
  "rounds": [
   [
    {
-    "id": "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13",
-    "name": "Ultron",
-    "tk": "Ultron",
-    "img": "https://cdn.dexscreener.com/cms/images/Zixu_dYenv6CU5je?width=800&height=800&quality=95&format=auto",
-    "cap": 73442,
-    "born": 1798131485000,
-    "liq": 18289.15,
-    "up": 59.21
+    "id": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "name": "dogwifhat",
+    "tk": "WIF",
+    "img": "https://cdn.dexscreener.com/cms/images/c3788335fe7010d9c32ede4f211118f4a703e0b47fee61cd503c33cc9cde242a?width=800&height=800&quality=95&format=auto",
+    "cap": 109526837,
+    "born": 1700510070000,
+    "liq": 3236053.38,
+    "up": -1.48
    },
+   {
+    "id": "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi",
+    "name": "Pluto",
+    "tk": "PLUTO",
+    "img": "https://cdn.dexscreener.com/cms/images/Vky0szYvJRWxrgdD?width=800&height=800&quality=95&format=auto",
+    "cap": 41795,
+    "born": 1764171498000,
+    "liq": 13955.45,
+    "up": 53.63
+   }
+  ],
+  [
+   {
+    "id": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+    "name": "Fartcoin",
+    "tk": "Fartcoin",
+    "img": "https://cdn.dexscreener.com/cms/images/9af5672845c89585e9ff1e3b26a640090324aa4d92222052d1043e60ef8182de?width=800&height=800&quality=95&format=auto",
+    "cap": 64873861,
+    "born": 1729231787000,
+    "liq": 3840501.08,
+    "up": -0.49
+   },
+   {
+    "id": "7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump",
+    "name": "3dDamien",
+    "tk": "3DDAMIEN",
+    "img": "https://cdn.dexscreener.com/cms/images/9Ho2tFx6b267qgAL?width=800&height=800&quality=95&format=auto",
+    "cap": 45984,
+    "born": 1798326193000,
+    "liq": 13926.06,
+    "up": -22.61
+   }
+  ],
+  [
+   {
+    "id": "4MvoyHyZbUnsj1yy67n85SuC5QtqZDQUq7D3DQ8ppump",
+    "name": "Federal Crypto Reserve",
+    "tk": "FCR",
+    "cap": 42156957,
+    "born": 1798045728000,
+    "liq": 419691.62,
+    "up": -77.8
+   },
+   {
+    "id": "63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9",
+    "name": "GIGACHAD",
+    "tk": "GIGA",
+    "img": "https://cdn.dexscreener.com/cms/images/102ba1dee6cf6239b293dbd86e0e11ddf78e74cdce00030c4511096bd2480e26?width=800&height=800&quality=95&format=auto",
+    "cap": 11580944,
+    "born": 1704403186000,
+    "liq": 936373.28,
+    "up": -1.12
+   }
+  ],
+  [
    {
     "id": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
     "name": "USELESS COIN",
     "tk": "USELESS",
     "img": "https://cdn.dexscreener.com/cms/images/4f8af59f26d45252fb4379d4b1a1e61d0b419fd34dab2ec9f3ba77585d1783cb?width=800&height=800&quality=95&format=auto",
-    "cap": 123506025,
+    "cap": 110734294,
     "born": 1746886996000,
-    "liq": 2848311.96,
-    "up": -6.18
-   }
-  ],
-  [
-   {
-    "id": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-    "name": "Cartoon Money",
-    "tk": "CBUCKS",
-    "img": "https://cdn.dexscreener.com/cms/images/2bajn2a05AdQGV-4?width=800&height=800&quality=95&format=auto",
-    "cap": 3218615,
-    "born": 1791311393000,
-    "liq": 214709.55,
-    "up": -13.37
+    "liq": 2686001.56,
+    "up": -11.23
    },
    {
-    "id": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
-    "name": "Popcat",
-    "tk": "POPCAT",
-    "img": "https://cdn.dexscreener.com/cms/images/Pp6Fvh41hc0bHGK8?width=800&height=800&quality=95&format=auto",
-    "cap": 22391533,
-    "born": 1702415044000,
-    "liq": 1922835.48,
-    "up": -2.65
+    "id": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+    "name": "ZOGE",
+    "tk": "ZOGE",
+    "img": "https://cdn.dexscreener.com/cms/images/2V5HYmGPrCbpL7h0?width=800&height=800&quality=95&format=auto",
+    "cap": 1878399,
+    "born": 1796682663000,
+    "liq": 94523.24,
+    "up": 4.58
    }
   ],
   [
@@ -53,62 +96,19 @@
     "name": "2027",
     "tk": "2027",
     "img": "https://cdn.dexscreener.com/cms/images/6hpapb4S5oJ_NvSy?width=800&height=800&quality=95&format=auto",
-    "cap": 89743,
+    "cap": 102399,
     "born": 1796235618000,
-    "liq": 20202.63,
-    "up": -52
-   },
-   {
-    "id": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-    "name": "ZOGE",
-    "tk": "ZOGE",
-    "img": "https://cdn.dexscreener.com/cms/images/2V5HYmGPrCbpL7h0?width=800&height=800&quality=95&format=auto",
-    "cap": 1793968,
-    "born": 1796682663000,
-    "liq": 92886.11,
-    "up": -2.53
-   }
-  ],
-  [
-   {
-    "id": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
-    "name": "Peanut the Squirrel",
-    "tk": "Pnut",
-    "img": "https://cdn.dexscreener.com/cms/images/7QdTiOGAHNPU2UAi?width=800&height=800&quality=95&format=auto",
-    "cap": 5123479,
-    "born": 1730387206000,
-    "liq": 837557.9,
-    "up": -2.01
+    "liq": 21696.77,
+    "up": 18.45
    },
    {
     "id": "RZDqcYLUczpgmwdespxtXr4RcpS3zddMFHh1dQkpump",
     "name": "Federal Crypto Reserve",
     "tk": "FCR",
-    "cap": 257332661,
+    "cap": 214710599,
     "born": 1798130313000,
-    "liq": 1042301.09,
-    "up": -86.25
-   }
-  ],
-  [
-   {
-    "id": "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump",
-    "name": "Just a chill guy",
-    "tk": "CHILLGUY",
-    "img": "https://cdn.dexscreener.com/cms/images/20ae19e21d577f3aead6ae8722a7a3a66c5376cbf11f10d278807bef32551b46?width=800&height=800&quality=95&format=auto",
-    "cap": 7002352,
-    "born": 1731701302000,
-    "liq": 835773.42,
-    "up": -6.92
-   },
-   {
-    "id": "8GCUKfE5Nm9NQmyjiA9KWhTbkFksjNqYYnA3Mbtt1USD",
-    "name": "USDT TRC20",
-    "tk": "TRC20",
-    "cap": 1499700070,
-    "born": 1798177394000,
-    "liq": 1498701450.21,
-    "up": 0
+    "liq": 949760.22,
+    "up": -17.89
    }
   ]
  ]

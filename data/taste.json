@@ -1,114 +1,114 @@
 {
- "day": 20815,
- "date": "2026-12-28",
- "poured": "2026-12-28T03:12:33.539Z",
+ "day": 20816,
+ "date": "2026-12-29",
+ "poured": "2026-12-29T04:52:18.570Z",
  "rounds": [
   [
    {
-    "id": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
-    "name": "dogwifhat",
-    "tk": "WIF",
-    "img": "https://cdn.dexscreener.com/cms/images/c3788335fe7010d9c32ede4f211118f4a703e0b47fee61cd503c33cc9cde242a?width=800&height=800&quality=95&format=auto",
-    "cap": 109526837,
-    "born": 1700510070000,
-    "liq": 3236053.38,
-    "up": -1.48
-   },
-   {
-    "id": "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi",
-    "name": "Pluto",
-    "tk": "PLUTO",
-    "img": "https://cdn.dexscreener.com/cms/images/Vky0szYvJRWxrgdD?width=800&height=800&quality=95&format=auto",
-    "cap": 41795,
-    "born": 1764171498000,
-    "liq": 13955.45,
-    "up": 53.63
-   }
-  ],
-  [
-   {
-    "id": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
-    "name": "Fartcoin",
-    "tk": "Fartcoin",
-    "img": "https://cdn.dexscreener.com/cms/images/9af5672845c89585e9ff1e3b26a640090324aa4d92222052d1043e60ef8182de?width=800&height=800&quality=95&format=auto",
-    "cap": 64873861,
-    "born": 1729231787000,
-    "liq": 3840501.08,
-    "up": -0.49
-   },
-   {
-    "id": "7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump",
-    "name": "3dDamien",
-    "tk": "3DDAMIEN",
-    "img": "https://cdn.dexscreener.com/cms/images/9Ho2tFx6b267qgAL?width=800&height=800&quality=95&format=auto",
-    "cap": 45984,
-    "born": 1798326193000,
-    "liq": 13926.06,
-    "up": -22.61
-   }
-  ],
-  [
-   {
-    "id": "4MvoyHyZbUnsj1yy67n85SuC5QtqZDQUq7D3DQ8ppump",
-    "name": "Federal Crypto Reserve",
-    "tk": "FCR",
-    "cap": 42156957,
-    "born": 1798045728000,
-    "liq": 419691.62,
-    "up": -77.8
-   },
-   {
-    "id": "63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9",
-    "name": "GIGACHAD",
-    "tk": "GIGA",
-    "img": "https://cdn.dexscreener.com/cms/images/102ba1dee6cf6239b293dbd86e0e11ddf78e74cdce00030c4511096bd2480e26?width=800&height=800&quality=95&format=auto",
-    "cap": 11580944,
-    "born": 1704403186000,
-    "liq": 936373.28,
-    "up": -1.12
-   }
-  ],
-  [
-   {
-    "id": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
-    "name": "USELESS COIN",
-    "tk": "USELESS",
-    "img": "https://cdn.dexscreener.com/cms/images/4f8af59f26d45252fb4379d4b1a1e61d0b419fd34dab2ec9f3ba77585d1783cb?width=800&height=800&quality=95&format=auto",
-    "cap": 110734294,
-    "born": 1746886996000,
-    "liq": 2686001.56,
-    "up": -11.23
-   },
-   {
-    "id": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-    "name": "ZOGE",
-    "tk": "ZOGE",
-    "img": "https://cdn.dexscreener.com/cms/images/2V5HYmGPrCbpL7h0?width=800&height=800&quality=95&format=auto",
-    "cap": 1878399,
-    "born": 1796682663000,
-    "liq": 94523.24,
-    "up": 4.58
-   }
-  ],
-  [
-   {
-    "id": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1",
-    "name": "2027",
+    "id": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+    "name": "Live Until 2027",
     "tk": "2027",
-    "img": "https://cdn.dexscreener.com/cms/images/6hpapb4S5oJ_NvSy?width=800&height=800&quality=95&format=auto",
-    "cap": 102399,
-    "born": 1796235618000,
-    "liq": 21696.77,
-    "up": 18.45
+    "img": "https://cdn.dexscreener.com/cms/images/RKddClgtEXZgrq-e?width=800&height=800&quality=95&format=auto",
+    "cap": 1733696,
+    "born": 1798429428000,
+    "liq": 107666.17,
+    "up": 920
    },
    {
-    "id": "RZDqcYLUczpgmwdespxtXr4RcpS3zddMFHh1dQkpump",
-    "name": "Federal Crypto Reserve",
-    "tk": "FCR",
-    "cap": 214710599,
-    "born": 1798130313000,
-    "liq": 949760.22,
-    "up": -17.89
+    "id": "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump",
+    "name": "PROJECT 486",
+    "tk": "486",
+    "img": "https://cdn.dexscreener.com/cms/images/UTmWfvwuQUy0bHSV?width=800&height=800&quality=95&format=auto",
+    "cap": 303207,
+    "born": 1791117877000,
+    "liq": 42502.35,
+    "up": 1.21
+   }
+  ],
+  [
+   {
+    "id": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
+    "name": "PCT",
+    "tk": "PCT",
+    "img": "https://cdn.dexscreener.com/cms/images/Y429VRyHL8h7OlEW?width=800&height=800&quality=95&format=auto",
+    "cap": 341881,
+    "born": 1798420106000,
+    "liq": 46857.63,
+    "up": 52.54
+   },
+   {
+    "id": "dj32WX6vXXR4FbL9BHDcP6uEtYCkDDQ8ctqmyG3pump",
+    "name": "PROJECT 2027",
+    "tk": "P27",
+    "cap": 2926853,
+    "born": 1797829838000,
+    "liq": 111075.25,
+    "up": -90.12
+   }
+  ],
+  [
+   {
+    "id": "8T4Ja9ksQes51io6y9xKVUwnVwBd7MFSHStuMtZgpump",
+    "name": "United States Federal Fund",
+    "tk": "USFF",
+    "cap": 371441008,
+    "born": 1798389239000,
+    "liq": 1254649.73,
+    "up": 9.06
+   },
+   {
+    "id": "ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY",
+    "name": "Moo Deng",
+    "tk": "MOODENG",
+    "img": "https://cdn.dexscreener.com/cms/images/8e02e1e7dec93a4ef4b2404976232940a1d80595e774cf3c5f2d6f23026867a9?width=800&height=800&quality=95&format=auto",
+    "cap": 23664856,
+    "born": 1725994387000,
+    "liq": 1579267.75,
+    "up": 1.92
+   }
+  ],
+  [
+   {
+    "id": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+    "name": "SPX6900 (Wormhole)",
+    "tk": "SPX",
+    "img": "https://cdn.dexscreener.com/cms/images/4bb3c10a18160c945786d4bd3a990ddf2134fbc456524a476a70531776446b5e?width=800&height=800&quality=95&format=auto",
+    "cap": 34605606,
+    "born": 1703129888000,
+    "liq": 1403111.71,
+    "up": 1.34
+   },
+   {
+    "id": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+    "name": "Pump",
+    "tk": "PUMP",
+    "img": "https://cdn.dexscreener.com/cms/images/a0d07b12d0c34be414b8ac98a827ff862cfd684554c8da4c63fa647eef0af501?width=800&height=800&quality=95&format=auto",
+    "cap": 1222456736,
+    "born": 1752512149000,
+    "liq": 21538739.4,
+    "up": 9.89
+   }
+  ],
+  [
+   {
+    "id": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+    "name": "Pudgy Penguins",
+    "tk": "PENGU",
+    "img": "https://cdn.dexscreener.com/cms/images/9d5188f603b49ab02f7a75e5d2c2959ec2947c98181501fb11688672e9394efd?width=800&height=800&quality=95&format=auto",
+    "cap": 203447001,
+    "born": 1734440426000,
+    "liq": 1799893.96,
+    "up": 2.53
+   },
+   {
+    "id": "DkQYd9q2p7VSruiKhj54wu4F9CbyqruCRKFewg3dpump",
+    "name": "Autistic Goat Intelligence",
+    "tk": "AGI",
+    "img": "https://cdn.dexscreener.com/cms/images/nT-CJbx-dNv36JCT?width=800&height=800&quality=95&format=auto",
+    "cap": 99811,
+    "born": 1790812557000,
+    "liq": 22931.23,
+    "up": 58.91
    }
   ]
  ]

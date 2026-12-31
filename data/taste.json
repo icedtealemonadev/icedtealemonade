@@ -1,116 +1,116 @@
 {
- "day": 20817,
- "date": "2026-12-30",
- "poured": "2026-12-30T03:42:32.668Z",
+ "day": 20818,
+ "date": "2026-12-31",
+ "poured": "2026-12-31T03:50:30.140Z",
  "rounds": [
   [
    {
-    "id": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
-    "name": "Pudgy Penguins",
-    "tk": "PENGU",
-    "img": "https://cdn.dexscreener.com/cms/images/9d5188f603b49ab02f7a75e5d2c2959ec2947c98181501fb11688672e9394efd?width=800&height=800&quality=95&format=auto",
-    "cap": 198501140,
-    "born": 1734440426000,
-    "liq": 1859412.71,
-    "up": 5.41
-   },
-   {
-    "id": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
-    "name": "cat in a dogs world",
-    "tk": "MEW",
-    "img": "https://cdn.dexscreener.com/cms/images/33effe52dd5b1f6574ca5baaca9c02fecdecb557607a2a72889ceb0537eae9be?width=800&height=800&quality=95&format=auto",
-    "cap": 23325853,
-    "born": 1711430534000,
-    "liq": 5332640.2,
-    "up": -2.58
-   }
-  ],
-  [
-   {
-    "id": "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump",
-    "name": "looksmax.org",
-    "tk": "LOOKSMAX",
-    "img": "https://cdn.dexscreener.com/cms/images/Po6inHu739dIHHZS?width=800&height=800&quality=95&format=auto",
-    "cap": 151587,
-    "born": 1786612760000,
-    "liq": 47896.9,
-    "up": -19.2
-   },
-   {
-    "id": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
-    "name": "Live Until 2027",
-    "tk": "2027",
-    "img": "https://cdn.dexscreener.com/cms/images/RKddClgtEXZgrq-e?width=800&height=800&quality=95&format=auto",
-    "cap": 1817296,
-    "born": 1798429428000,
-    "liq": 120483.97,
-    "up": 61.51
-   }
-  ],
-  [
-   {
-    "id": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-    "name": "Cartoon Money",
-    "tk": "CBUCKS",
-    "img": "https://cdn.dexscreener.com/cms/images/2bajn2a05AdQGV-4?width=800&height=800&quality=95&format=auto",
-    "cap": 3328013,
-    "born": 1791311393000,
-    "liq": 218675.11,
-    "up": 15.29
-   },
-   {
-    "id": "FeLqiGuEe4sFdyTeTd4Y2yMmuNHwjLE69vvcdfaSpepe",
-    "name": "PepePad",
-    "tk": "PEPAD",
-    "img": "https://cdn.dexscreener.com/cms/images/iy05yZv6-RcE8c8c?width=800&height=800&quality=95&format=auto",
-    "cap": 293012,
-    "born": 1798091595000,
-    "liq": 35236.42,
-    "up": -5.47
-   }
-  ],
-  [
-   {
-    "id": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
-    "name": "Kamino",
-    "tk": "KMNO",
-    "img": "https://cdn.dexscreener.com/cms/images/b3b9a0026bec75db0e4ecb6e023901a812dad85d3ffa1d2ec8b3a53ca498da31?width=800&height=800&quality=95&format=auto",
-    "cap": 116021423,
-    "born": 1728555415000,
-    "liq": 1155223.2,
-    "up": -4.85
-   },
-   {
-    "id": "7Y7V1a4m2nWK7BMgbka5B4vR1pDvCK7yva3Hnrqkraze",
-    "name": "Nasduck",
-    "tk": "Nasduck",
-    "img": "https://cdn.dexscreener.com/cms/images/KlM1gGPjU3YProoO?width=800&height=800&quality=95&format=auto",
-    "cap": 28412,
-    "born": 1788742003000,
-    "liq": 18149.67,
-    "up": 75.6
-   }
-  ],
-  [
-   {
-    "id": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
-    "name": "USELESS COIN",
-    "tk": "USELESS",
-    "img": "https://cdn.dexscreener.com/cms/images/4f8af59f26d45252fb4379d4b1a1e61d0b419fd34dab2ec9f3ba77585d1783cb?width=800&height=800&quality=95&format=auto",
-    "cap": 106924651,
-    "born": 1746886996000,
-    "liq": 2647634.73,
-    "up": -4.57
+    "id": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
+    "name": "Spoderman Fidel",
+    "tk": "FIDEL",
+    "img": "https://cdn.dexscreener.com/cms/images/7OWXmZ_choFh5xFq?width=800&height=800&quality=95&format=auto",
+    "cap": 41625,
+    "born": 1798517007000,
+    "liq": 15930.62,
+    "up": -21.43
    },
    {
     "id": "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump",
     "name": "Just a chill guy",
     "tk": "CHILLGUY",
     "img": "https://cdn.dexscreener.com/cms/images/20ae19e21d577f3aead6ae8722a7a3a66c5376cbf11f10d278807bef32551b46?width=800&height=800&quality=95&format=auto",
-    "cap": 7145915,
+    "cap": 7767151,
     "born": 1731701302000,
-    "liq": 843564.01,
-    "up": 4.75
+    "liq": 894720.4,
+    "up": 9.18
+   }
+  ],
+  [
+   {
+    "id": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+    "name": "Pump",
+    "tk": "PUMP",
+    "img": "https://cdn.dexscreener.com/cms/images/a0d07b12d0c34be414b8ac98a827ff862cfd684554c8da4c63fa647eef0af501?width=800&height=800&quality=95&format=auto",
+    "cap": 1276392779,
+    "born": 1752512149000,
+    "liq": 22037093.04,
+    "up": 8.65
+   },
+   {
+    "id": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
+    "name": "Baby Zoge",
+    "tk": "BABYZOGE",
+    "img": "https://cdn.dexscreener.com/cms/images/nqLLR49lmD_1GeB4?width=800&height=800&quality=95&format=auto",
+    "cap": 128480,
+    "born": 1798333020000,
+    "liq": 34161.16,
+    "up": 25.86
+   }
+  ],
+  [
+   {
+    "id": "H133TpJVPTKeA7AWtvgQ15zKegPBDgGPaGdX94UgJ8sq",
+    "name": "Stonky",
+    "tk": "STONKY",
+    "img": "https://cdn.dexscreener.com/cms/images/_UnNsxZJyhuM-V4o?width=800&height=800&quality=95&format=auto",
+    "cap": 76511,
+    "born": 1790072309000,
+    "liq": 12574.36,
+    "up": 120
+   },
+   {
+    "id": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+    "name": "USELESS COIN",
+    "tk": "USELESS",
+    "img": "https://cdn.dexscreener.com/cms/images/4f8af59f26d45252fb4379d4b1a1e61d0b419fd34dab2ec9f3ba77585d1783cb?width=800&height=800&quality=95&format=auto",
+    "cap": 112025276,
+    "born": 1746886996000,
+    "liq": 2754398.11,
+    "up": 4.97
+   }
+  ],
+  [
+   {
+    "id": "63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9",
+    "name": "GIGACHAD",
+    "tk": "GIGA",
+    "img": "https://cdn.dexscreener.com/cms/images/102ba1dee6cf6239b293dbd86e0e11ddf78e74cdce00030c4511096bd2480e26?width=800&height=800&quality=95&format=auto",
+    "cap": 12162772,
+    "born": 1704403186000,
+    "liq": 976449.62,
+    "up": 3.55
+   },
+   {
+    "id": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+    "name": "Pudgy Penguins",
+    "tk": "PENGU",
+    "img": "https://cdn.dexscreener.com/cms/images/9d5188f603b49ab02f7a75e5d2c2959ec2947c98181501fb11688672e9394efd?width=800&height=800&quality=95&format=auto",
+    "cap": 218397027,
+    "born": 1734440426000,
+    "liq": 2011046.1,
+    "up": 9.8
+   }
+  ],
+  [
+   {
+    "id": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+    "name": "CASH",
+    "tk": "CASH",
+    "img": "https://cdn.dexscreener.com/cms/images/https%3A%2F%2Fcoin-images.coingecko.com%2Fcoins%2Fimages%2F69679%2Flarge%2Fcash.jpg%3F1759283906?width=800&height=800&quality=95&format=auto",
+    "cap": 104476,
+    "born": 1757652981000,
+    "liq": 2659313.19,
+    "up": 0.01
+   },
+   {
+    "id": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
+    "name": "mimbo",
+    "tk": "mimbo",
+    "img": "https://cdn.dexscreener.com/cms/images/L5Gi6q6OJhvwvDQK?width=800&height=800&quality=95&format=auto",
+    "cap": 126951,
+    "born": 1798576345000,
+    "liq": 26544.49,
+    "up": 85
    }
   ]
  ]

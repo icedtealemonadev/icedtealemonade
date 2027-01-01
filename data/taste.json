@@ -1,116 +1,115 @@
 {
- "day": 20818,
- "date": "2026-12-31",
- "poured": "2026-12-31T03:50:30.140Z",
+ "day": 20819,
+ "date": "2027-01-01",
+ "poured": "2027-01-01T03:58:47.963Z",
  "rounds": [
   [
    {
-    "id": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
-    "name": "Spoderman Fidel",
-    "tk": "FIDEL",
-    "img": "https://cdn.dexscreener.com/cms/images/7OWXmZ_choFh5xFq?width=800&height=800&quality=95&format=auto",
-    "cap": 41625,
-    "born": 1798517007000,
-    "liq": 15930.62,
-    "up": -21.43
+    "id": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
+    "name": "Baby Zoge",
+    "tk": "BABYZOGE",
+    "img": "https://cdn.dexscreener.com/cms/images/nqLLR49lmD_1GeB4?width=800&height=800&quality=95&format=auto",
+    "cap": 105595,
+    "born": 1798333020000,
+    "liq": 31088.27,
+    "up": -20.11
+   },
+   {
+    "id": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+    "name": "Pump",
+    "tk": "PUMP",
+    "img": "https://cdn.dexscreener.com/cms/images/a0d07b12d0c34be414b8ac98a827ff862cfd684554c8da4c63fa647eef0af501?width=800&height=800&quality=95&format=auto",
+    "cap": 1252899447,
+    "born": 1752512149000,
+    "liq": 21849939.07,
+    "up": -2.15
+   }
+  ],
+  [
+   {
+    "id": "BHS8LHW11NKxzxyCtqz9NJbTkh3h94WqeMVYgTY5pump",
+    "name": "Self-Evolving Agent",
+    "tk": "YOYO",
+    "img": "https://cdn.dexscreener.com/cms/images/1QnPMneCWsxqEgy0?width=800&height=800&quality=95&format=auto",
+    "cap": 71805,
+    "born": 1772997264000,
+    "liq": 24303.86,
+    "up": 28.61
+   },
+   {
+    "id": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+    "name": "SPX6900 (Wormhole)",
+    "tk": "SPX",
+    "img": "https://cdn.dexscreener.com/cms/images/4bb3c10a18160c945786d4bd3a990ddf2134fbc456524a476a70531776446b5e?width=800&height=800&quality=95&format=auto",
+    "cap": 33588306,
+    "born": 1703129888000,
+    "liq": 1381229.11,
+    "up": -5.86
+   }
+  ],
+  [
+   {
+    "id": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+    "name": "ZOGE",
+    "tk": "ZOGE",
+    "img": "https://cdn.dexscreener.com/cms/images/2V5HYmGPrCbpL7h0?width=800&height=800&quality=95&format=auto",
+    "cap": 1859315,
+    "born": 1796682663000,
+    "liq": 106814.33,
+    "up": -12.8
    },
    {
     "id": "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump",
     "name": "Just a chill guy",
     "tk": "CHILLGUY",
     "img": "https://cdn.dexscreener.com/cms/images/20ae19e21d577f3aead6ae8722a7a3a66c5376cbf11f10d278807bef32551b46?width=800&height=800&quality=95&format=auto",
-    "cap": 7767151,
+    "cap": 7882803,
     "born": 1731701302000,
-    "liq": 894720.4,
-    "up": 9.18
+    "liq": 892662.05,
+    "up": 1.65
    }
   ],
   [
    {
-    "id": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
-    "name": "Pump",
-    "tk": "PUMP",
-    "img": "https://cdn.dexscreener.com/cms/images/a0d07b12d0c34be414b8ac98a827ff862cfd684554c8da4c63fa647eef0af501?width=800&height=800&quality=95&format=auto",
-    "cap": 1276392779,
-    "born": 1752512149000,
-    "liq": 22037093.04,
-    "up": 8.65
+    "id": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+    "name": "three.ws",
+    "tk": "three",
+    "img": "https://cdn.dexscreener.com/cms/images/j22gRd6Z2GowwOvM?width=800&height=800&quality=95&format=auto",
+    "cap": 1063585,
+    "born": 1777446541000,
+    "liq": 182160,
+    "up": -16.87
    },
    {
-    "id": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
-    "name": "Baby Zoge",
-    "tk": "BABYZOGE",
-    "img": "https://cdn.dexscreener.com/cms/images/nqLLR49lmD_1GeB4?width=800&height=800&quality=95&format=auto",
-    "cap": 128480,
-    "born": 1798333020000,
-    "liq": 34161.16,
-    "up": 25.86
+    "id": "ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY",
+    "name": "Moo Deng",
+    "tk": "MOODENG",
+    "img": "https://cdn.dexscreener.com/cms/images/8e02e1e7dec93a4ef4b2404976232940a1d80595e774cf3c5f2d6f23026867a9?width=800&height=800&quality=95&format=auto",
+    "cap": 23406686,
+    "born": 1725994387000,
+    "liq": 1569410.09,
+    "up": -3.58
    }
   ],
   [
    {
-    "id": "H133TpJVPTKeA7AWtvgQ15zKegPBDgGPaGdX94UgJ8sq",
-    "name": "Stonky",
-    "tk": "STONKY",
-    "img": "https://cdn.dexscreener.com/cms/images/_UnNsxZJyhuM-V4o?width=800&height=800&quality=95&format=auto",
-    "cap": 76511,
-    "born": 1790072309000,
-    "liq": 12574.36,
-    "up": 120
+    "id": "aNUgcuMZmyA8vYJoshBn1vtRA8XqJb1zxoH4SMHpump",
+    "name": "PROJECT 2027",
+    "tk": "P27",
+    "cap": 8189203,
+    "born": 1798615146000,
+    "liq": 187962.14,
+    "up": -98.41
    },
    {
-    "id": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
-    "name": "USELESS COIN",
-    "tk": "USELESS",
-    "img": "https://cdn.dexscreener.com/cms/images/4f8af59f26d45252fb4379d4b1a1e61d0b419fd34dab2ec9f3ba77585d1783cb?width=800&height=800&quality=95&format=auto",
-    "cap": 112025276,
-    "born": 1746886996000,
-    "liq": 2754398.11,
-    "up": 4.97
-   }
-  ],
-  [
-   {
-    "id": "63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9",
-    "name": "GIGACHAD",
-    "tk": "GIGA",
-    "img": "https://cdn.dexscreener.com/cms/images/102ba1dee6cf6239b293dbd86e0e11ddf78e74cdce00030c4511096bd2480e26?width=800&height=800&quality=95&format=auto",
-    "cap": 12162772,
-    "born": 1704403186000,
-    "liq": 976449.62,
-    "up": 3.55
-   },
-   {
-    "id": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
-    "name": "Pudgy Penguins",
-    "tk": "PENGU",
-    "img": "https://cdn.dexscreener.com/cms/images/9d5188f603b49ab02f7a75e5d2c2959ec2947c98181501fb11688672e9394efd?width=800&height=800&quality=95&format=auto",
-    "cap": 218397027,
-    "born": 1734440426000,
-    "liq": 2011046.1,
-    "up": 9.8
-   }
-  ],
-  [
-   {
-    "id": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
-    "name": "CASH",
-    "tk": "CASH",
-    "img": "https://cdn.dexscreener.com/cms/images/https%3A%2F%2Fcoin-images.coingecko.com%2Fcoins%2Fimages%2F69679%2Flarge%2Fcash.jpg%3F1759283906?width=800&height=800&quality=95&format=auto",
-    "cap": 104476,
-    "born": 1757652981000,
-    "liq": 2659313.19,
-    "up": 0.01
-   },
-   {
-    "id": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
-    "name": "mimbo",
-    "tk": "mimbo",
-    "img": "https://cdn.dexscreener.com/cms/images/L5Gi6q6OJhvwvDQK?width=800&height=800&quality=95&format=auto",
-    "cap": 126951,
-    "born": 1798576345000,
-    "liq": 26544.49,
-    "up": 85
+    "id": "CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump",
+    "name": "Goatseus Maximus",
+    "tk": "GOAT",
+    "img": "https://cdn.dexscreener.com/cms/images/e857505d98436d21d13451a83c93ff4db36d0b53829af8070ddae75845d9b459?width=800&height=800&quality=95&format=auto",
+    "cap": 10405357,
+    "born": 1728595144000,
+    "liq": 956259.04,
+    "up": 2.88
    }
   ]
  ]

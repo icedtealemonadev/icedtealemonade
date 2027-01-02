@@ -1,115 +1,112 @@
 {
- "day": 20819,
- "date": "2027-01-01",
- "poured": "2027-01-01T03:58:47.963Z",
+ "day": 20820,
+ "date": "2027-01-02",
+ "poured": "2027-01-02T03:39:23.305Z",
  "rounds": [
   [
    {
-    "id": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
-    "name": "Baby Zoge",
-    "tk": "BABYZOGE",
-    "img": "https://cdn.dexscreener.com/cms/images/nqLLR49lmD_1GeB4?width=800&height=800&quality=95&format=auto",
-    "cap": 105595,
-    "born": 1798333020000,
-    "liq": 31088.27,
-    "up": -20.11
+    "id": "23Wg3d5EPozKFbswKe14sDNLAxRJsxNkABT485rDpump",
+    "name": "Federal Crypto Reserve",
+    "tk": "FCR",
+    "cap": 376234557,
+    "born": 1798748038000,
+    "liq": 1242600.71,
+    "up": 38.83
    },
    {
-    "id": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
-    "name": "Pump",
-    "tk": "PUMP",
-    "img": "https://cdn.dexscreener.com/cms/images/a0d07b12d0c34be414b8ac98a827ff862cfd684554c8da4c63fa647eef0af501?width=800&height=800&quality=95&format=auto",
-    "cap": 1252899447,
-    "born": 1752512149000,
-    "liq": 21849939.07,
-    "up": -2.15
+    "id": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+    "name": "USELESS COIN",
+    "tk": "USELESS",
+    "img": "https://cdn.dexscreener.com/cms/images/4f8af59f26d45252fb4379d4b1a1e61d0b419fd34dab2ec9f3ba77585d1783cb?width=800&height=800&quality=95&format=auto",
+    "cap": 94605706,
+    "born": 1746886996000,
+    "liq": 2465256.33,
+    "up": -2.46
    }
   ],
   [
-   {
-    "id": "BHS8LHW11NKxzxyCtqz9NJbTkh3h94WqeMVYgTY5pump",
-    "name": "Self-Evolving Agent",
-    "tk": "YOYO",
-    "img": "https://cdn.dexscreener.com/cms/images/1QnPMneCWsxqEgy0?width=800&height=800&quality=95&format=auto",
-    "cap": 71805,
-    "born": 1772997264000,
-    "liq": 24303.86,
-    "up": 28.61
-   },
    {
     "id": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
     "name": "SPX6900 (Wormhole)",
     "tk": "SPX",
     "img": "https://cdn.dexscreener.com/cms/images/4bb3c10a18160c945786d4bd3a990ddf2134fbc456524a476a70531776446b5e?width=800&height=800&quality=95&format=auto",
-    "cap": 33588306,
+    "cap": 32206193,
     "born": 1703129888000,
-    "liq": 1381229.11,
-    "up": -5.86
+    "liq": 1328318.46,
+    "up": -4.08
+   },
+   {
+    "id": "GWuc3zw53dHcFfsTEhanvuEHfwFvxst3gdzAPQH7pump",
+    "name": "United Oil Asset Fund",
+    "tk": "UOAF",
+    "cap": 268247568,
+    "born": 1798758974000,
+    "liq": 1048531.83,
+    "up": 61.81
    }
   ],
   [
+   {
+    "id": "MBcHpJ6HUkgVfWeJgUiryMBzgHLv2rEsqmMvA7qpump",
+    "name": "UGR",
+    "tk": "UGR",
+    "cap": 68307340,
+    "born": 1798483865000,
+    "liq": 529840.39,
+    "up": 38.86
+   },
+   {
+    "id": "rVmKGZHXkAcscFKp3EKe6ehDsn9uNmbeE9EtgHspump",
+    "name": "P27",
+    "tk": "P27",
+    "cap": 83321950,
+    "born": 1798691993000,
+    "liq": 585432.73,
+    "up": -97.04
+   }
+  ],
+  [
+   {
+    "id": "7cUG5xFG48ygqLZxEitTd4Gbaywf6wax52UGc2p3pump",
+    "name": "The Iranian Revolution",
+    "tk": "IRAN",
+    "img": "https://cdn.dexscreener.com/cms/images/13e5fefa87e117feb7bad439b458f5a3ea2cbc1ed18fbf551d0a71ed10a5fd48?width=800&height=800&quality=95&format=auto",
+    "cap": 27045,
+    "born": 1767747815000,
+    "liq": 12280.35,
+    "up": 132
+   },
+   {
+    "id": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
+    "name": "cat in a dogs world",
+    "tk": "MEW",
+    "img": "https://cdn.dexscreener.com/cms/images/33effe52dd5b1f6574ca5baaca9c02fecdecb557607a2a72889ceb0537eae9be?width=800&height=800&quality=95&format=auto",
+    "cap": 22875019,
+    "born": 1711430534000,
+    "liq": 5218797.4,
+    "up": -4.05
+   }
+  ],
+  [
+   {
+    "id": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
+    "name": "The Mask Of Z",
+    "tk": "ZMASK",
+    "img": "https://cdn.dexscreener.com/cms/images/yrvM-V_08oCOKZl1?width=800&height=800&quality=95&format=auto",
+    "cap": 48358,
+    "born": 1798641431000,
+    "liq": 18827.21,
+    "up": 13.36
+   },
    {
     "id": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
     "name": "ZOGE",
     "tk": "ZOGE",
     "img": "https://cdn.dexscreener.com/cms/images/2V5HYmGPrCbpL7h0?width=800&height=800&quality=95&format=auto",
-    "cap": 1859315,
+    "cap": 1670355,
     "born": 1796682663000,
-    "liq": 106814.33,
-    "up": -12.8
-   },
-   {
-    "id": "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump",
-    "name": "Just a chill guy",
-    "tk": "CHILLGUY",
-    "img": "https://cdn.dexscreener.com/cms/images/20ae19e21d577f3aead6ae8722a7a3a66c5376cbf11f10d278807bef32551b46?width=800&height=800&quality=95&format=auto",
-    "cap": 7882803,
-    "born": 1731701302000,
-    "liq": 892662.05,
-    "up": 1.65
-   }
-  ],
-  [
-   {
-    "id": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-    "name": "three.ws",
-    "tk": "three",
-    "img": "https://cdn.dexscreener.com/cms/images/j22gRd6Z2GowwOvM?width=800&height=800&quality=95&format=auto",
-    "cap": 1063585,
-    "born": 1777446541000,
-    "liq": 182160,
-    "up": -16.87
-   },
-   {
-    "id": "ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY",
-    "name": "Moo Deng",
-    "tk": "MOODENG",
-    "img": "https://cdn.dexscreener.com/cms/images/8e02e1e7dec93a4ef4b2404976232940a1d80595e774cf3c5f2d6f23026867a9?width=800&height=800&quality=95&format=auto",
-    "cap": 23406686,
-    "born": 1725994387000,
-    "liq": 1569410.09,
-    "up": -3.58
-   }
-  ],
-  [
-   {
-    "id": "aNUgcuMZmyA8vYJoshBn1vtRA8XqJb1zxoH4SMHpump",
-    "name": "PROJECT 2027",
-    "tk": "P27",
-    "cap": 8189203,
-    "born": 1798615146000,
-    "liq": 187962.14,
-    "up": -98.41
-   },
-   {
-    "id": "CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump",
-    "name": "Goatseus Maximus",
-    "tk": "GOAT",
-    "img": "https://cdn.dexscreener.com/cms/images/e857505d98436d21d13451a83c93ff4db36d0b53829af8070ddae75845d9b459?width=800&height=800&quality=95&format=auto",
-    "cap": 10405357,
-    "born": 1728595144000,
-    "liq": 956259.04,
-    "up": 2.88
+    "liq": 98773.78,
+    "up": -10.55
    }
   ]
  ]
